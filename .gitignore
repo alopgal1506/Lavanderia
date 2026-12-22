@@ -1,0 +1,22 @@
+# Variables de entorno (contraseñas)
+.env
+
+# Python / Django
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+*.log
+backend/static/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
