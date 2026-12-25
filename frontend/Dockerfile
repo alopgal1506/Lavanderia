@@ -7,4 +7,4 @@ RUN npm install
 COPY . .
 
 EXPOSE 8081
-CMD ["npx", "expo", "start", "--tunnel", "ngrok"]
+CMD ["npx", "expo", "start"]

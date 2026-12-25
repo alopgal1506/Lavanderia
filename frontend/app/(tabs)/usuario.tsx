@@ -1,11 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { Text, View, FlatList, ActivityIndicator } from 'react-native';
-import './global.css';
 
 // Cambia TU_IP_LOCAL por la IP de tu ordenador en el Wi-Fi (ej: 192.168.1.35)
 const API_URL = 'http://172.17.0.1:8080/usuarios/';
 
-export default function App() {
+export default function Usuario() {
   const [usuarios, setUsuarios] = useState([]);
   const [loading, setLoading] = useState(true);
 
